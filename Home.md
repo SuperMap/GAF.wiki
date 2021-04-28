@@ -58,11 +58,11 @@
 
 后端：标准实现调用、分析组件的自定义扩展实现
 
-2.3.前端控件使用说明
+2.3. [GAF前端控件使用说明](https://github.com/SuperMap/GAF/wiki/GAF%E5%89%8D%E7%AB%AF%E6%8E%A7%E4%BB%B6gaf-ui%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
- [gaf-ui控件](https://github.com/SuperMap/GAF/wiki/GAF%E5%89%8D%E7%AB%AF%E6%8E%A7%E4%BB%B6gaf-ui%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)使用说明
+通用控件gaf-ui使用说明
 
-gaf-map-ui 地图控件使用说明
+地图控件gaf-map-ui使用说明
 
 （地图控件、地图应用的样式/配置开发者使用说明）
 
