@@ -34,8 +34,7 @@
 
 1.3.boot版
 
-部署打包运行
-
+[boot版打包部署运行](https://github.com/SuperMap/GAF/wiki/gaf-boot%E9%83%A8%E7%BD%B2%E8%BF%90%E8%A1%8C)
 
 2.专题说明：
 
