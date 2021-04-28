@@ -24,9 +24,9 @@
 
 1.1. [基于GAF开源代码的GIS应用开发入门](https://github.com/SuperMap/GAF/wiki/GAF%E5%BC%80%E5%8F%91%E8%80%85%E5%85%A5%E9%97%A8)
 
-开源代码拉取、本地构建和部署
+开源代码拉取、本地构建和部署,fork and pull
 
-代码问题反馈 pr
+代码问题反馈和代码贡献, pull request
 
 1.2.二次开发流程
 
