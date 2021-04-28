@@ -20,7 +20,7 @@
 
 1.代码工程
 
-1.1. [GAF代码结构](https://github.com/SuperMap/GAF/wiki/%E5%B7%A5%E7%A8%8B%E4%BB%A3%E7%A0%81%E7%BB%93%E6%9E%84)
+1.1. GAF[代码工程结构](https://github.com/SuperMap/GAF/wiki/GAF%E4%BB%A3%E7%A0%81%E5%B7%A5%E7%A8%8B%E7%BB%93%E6%9E%84)
 
 1.1.开源代码使用
 
@@ -60,7 +60,7 @@
 
 2.3.前端控件使用说明
 
-gaf-ui 公共前端使用说明
+ gaf-ui公共[前端控件](https://github.com/SuperMap/GAF/wiki/GAF%E5%89%8D%E7%AB%AF%E6%8E%A7%E4%BB%B6gaf-ui%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)使用说明
 
 gaf-map-ui 地图控件使用说明
 
