@@ -32,9 +32,7 @@
 
 基于gaf(main分支的小版本tag)开发自己代码工程，比如gaf-pro
 
-1.3.boot版
-
-[boot版打包部署运行](https://github.com/SuperMap/GAF/wiki/gaf-boot%E9%83%A8%E7%BD%B2%E8%BF%90%E8%A1%8C)
+1.3.[boot版打包部署运行](https://github.com/SuperMap/GAF/wiki/gaf-boot%E9%83%A8%E7%BD%B2%E8%BF%90%E8%A1%8C)
 
 2.专题说明：
 
