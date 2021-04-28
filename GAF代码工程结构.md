@@ -1,7 +1,5 @@
 ```
 
-工程代码结构
-
 SuperMap GAF
 ├── gaf-bom -- 依赖版本控制
 ├── gaf-boot -- springboot单工程版
