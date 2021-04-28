@@ -28,7 +28,7 @@
 
 代码问题反馈和代码贡献, pull request
 
-1.2.二次开发流程
+1.2.二次开发 [基于GAF的二次开发（组件改造和新加）指南](https://github.com/SuperMap/GAF/wiki/%E5%9F%BA%E4%BA%8EGAF%E7%9A%84%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91%EF%BC%88%E7%BB%84%E4%BB%B6%E6%94%B9%E9%80%A0%E5%92%8C%E6%96%B0%E5%8A%A0%EF%BC%89%E6%8C%87%E5%8D%97)
 
 基于gaf(main分支的小版本tag)开发自己代码工程(前端+后端)，比如gaf-pro
 
