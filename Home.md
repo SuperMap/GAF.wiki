@@ -46,7 +46,7 @@
 
 2.1.2.工作空间管理
 
-2.1.3.插件端数据管理、同步，服务发布
+2.1.3.桌面端插件进行数据管理、同步和服务发布 [桌面端GAF插件使用说明](https://github.com/SuperMap/GAF/wiki/%E6%A1%8C%E9%9D%A2%E7%AB%AFGAF%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86%E6%8F%92%E4%BB%B6%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
 2.2.[地图应用扩展开发指南](https://github.com/SuperMap/GAF/wiki/%E5%9C%B0%E5%9B%BE%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%E6%8C%87%E5%8D%97)
 
