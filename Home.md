@@ -60,9 +60,9 @@
 
 2.2.5.叠加分析应用开发
 
-前端
+前端：使用地图应用控件中的分析组件
 
-后端：标准实现调用、分析组件的自定义扩展实现
+后端：标准实现调用、 [后端新增自定义分析实现](https://github.com/SuperMap/GAF/wiki/%E6%96%B0%E5%A2%9E%E5%88%86%E6%9E%90%E5%8A%9F%E8%83%BD%E7%9A%84%E8%87%AA%E5%AE%9A%E4%B9%89%E5%AE%9E%E7%8E%B0)
 
 2.3. [GAF前端控件使用说明](https://github.com/SuperMap/GAF/wiki/GAF%E5%89%8D%E7%AB%AF%E6%8E%A7%E4%BB%B6gaf-ui%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
 
