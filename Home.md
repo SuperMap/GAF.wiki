@@ -30,7 +30,11 @@
 
 1.2.二次开发流程
 
-基于gaf(main分支的小版本tag)开发自己代码工程，比如gaf-pro
+基于gaf(main分支的小版本tag)开发自己代码工程(前端+后端)，比如gaf-pro
+
+1.2.1.改造gaf原有组件
+
+1.2.2.添加自己的组件
 
 1.3.[boot版打包部署运行](https://github.com/SuperMap/GAF/wiki/gaf-boot%E9%83%A8%E7%BD%B2%E8%BF%90%E8%A1%8C)
 
