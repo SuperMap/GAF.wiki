@@ -10,10 +10,16 @@
 * 缓存框架：Redis
 * GIS基础软件：SuperMap GIS 10.1
 ### 2. 代码拉取
+- 2.1 直接拉取
 ```
 https://github.com/SuperMap/GAF.git
 ```
-- 项目结构介绍请前往首页查看GAF工程readme  https://github.com/SuperMap/GAF 
+- 2.2 Fork后拉取
+- 使用自己的github账号登陆并访问：https://github.com/SuperMap/GAF
+- 点击fork。跳转到自己的fork后的仓库
+- 本地开发环境拉取代码，注意本地和远程都是dev分支，使用命令git clone -b dev <你的仓库地址>
+- 添加GAF仓库的remote，用于拉取最新代码，执行命令git remote add supermap https://github.com/SuperMap/GAF.git
+- 2.3项目结构介绍请前往首页查看GAF工程readme  https://github.com/SuperMap/GAF 
 ### 3. 编译打包
 ```
 mvn clean
