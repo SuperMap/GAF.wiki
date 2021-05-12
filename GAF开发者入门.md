@@ -11,14 +11,16 @@
 * GIS基础软件：SuperMap GIS 10.1
 ### 2. 代码拉取
 - 2.1 直接拉取
+使用本地仓库，只使用远程仓库最新代码在本地运行和修改，所做修改不提交到远程开源仓库。
 ```
 https://github.com/SuperMap/GAF.git
 ```
-- 2.2 Fork后拉取
-- 使用自己的github账号登陆并访问：https://github.com/SuperMap/GAF
-- 点击fork。跳转到自己的fork后的仓库
-- 本地开发环境拉取代码，注意本地和远程都是dev分支，使用命令git clone -b dev <你的仓库地址>
-- 添加GAF仓库的remote，用于拉取最新代码，执行命令git remote add supermap https://github.com/SuperMap/GAF.git
+- 2.2 Fork拉取
+ fork可提交远程开源仓库。
+ 使用自己的github账号登陆并访问：https://github.com/SuperMap/GAF
+ 点击fork。跳转到自己的fork后的仓库
+ 本地开发环境拉取代码，注意本地和远程都是dev分支，使用命令git clone -b dev <你的仓库地址>
+ 添加GAF仓库的remote，用于拉取最新代码，执行命令git remote add supermap https://github.com/SuperMap/GAF.git
 - 2.3项目结构介绍请前往首页查看GAF工程readme  https://github.com/SuperMap/GAF 
 ### 3. 编译打包
 ```
@@ -84,9 +86,14 @@ $ docker run -p 8080:8080 -d xxx(制作镜像定义的镜像名)
 * 环境变量参数参考组件下[Docker File](./gaf-cloud/gaf-biz/gaf-gis/gaf-map/gaf-map-app/src/main/k8s/Dockerfile)
 
 ### 7. 代码更新、提交
-* 拉取
+
+* 提交前先拉取仓库最新代码
 ```
 git pull <仓库名> <主分支名> --rebase
+```
+* 拉取fork仓库最新代码
+```
+git pull supermap dev --rebase
 ```
 * 本地新建一个local分支
 ```
@@ -114,6 +121,7 @@ git merge local
 ```
 git push <仓库名> <主分支名>
 ```
+
 ## 二、GAF前端开发指南
 ### 前端技术
 * Vue, Vuex, Vue-Router
