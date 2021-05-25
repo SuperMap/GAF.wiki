@@ -20,7 +20,7 @@
 
 1.代码工程
 
-[GAF代码工程结构](https://github.com/SuperMap/GAF/wiki/GAF%E4%BB%A3%E7%A0%81%E5%B7%A5%E7%A8%8B%E7%BB%93%E6%9E%84)
+详见： [GAF代码工程结构](https://github.com/SuperMap/GAF/wiki/GAF%E4%BB%A3%E7%A0%81%E5%B7%A5%E7%A8%8B%E7%BB%93%E6%9E%84)
 
 1.1. [基于GAF开源代码的GIS应用开发入门](https://github.com/SuperMap/GAF/wiki/GAF%E5%BC%80%E5%8F%91%E8%80%85%E5%85%A5%E9%97%A8) cloud版
 
