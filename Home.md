@@ -1,6 +1,6 @@
 # GAF技术文档
 
-（主库地址： https://gitee.com/supermapgaf/GAF）
+（主代码仓库地址： https://gitee.com/supermapgaf/GAF）
 
 
 
