@@ -13,15 +13,20 @@
 - 2.1 直接拉取
 使用本地仓库，只使用远程仓库最新代码在本地运行和修改，所做修改不提交到远程开源仓库。
 ```
-https://github.com/SuperMap/GAF.git
+https://gitee.com/supermapgaf/GAF
+
+特别提示：GAF有两个代码仓库，
+主代码仓库地址：https://gitee.com/supermapgaf/GAF
+镜像仓库地址：https://github.com/SuperMap/GAF
+若您要拉取代码(pull)、提交问题(new issue)和贡献代码（pull request），请到主代码仓库中操作，谢谢。
 ```
 - 2.2 Fork拉取
  fork可提交远程开源仓库。
- 使用自己的github账号登陆并访问：https://github.com/SuperMap/GAF
+ 使用自己的github账号登陆并访问：https://gitee.com/supermapgaf/GAF
  点击fork。跳转到自己的fork后的仓库
  本地开发环境拉取代码，注意本地和远程都是dev分支，使用命令git clone -b dev <你的仓库地址>
- 添加GAF仓库的remote，用于拉取最新代码，执行命令git remote add supermap https://github.com/SuperMap/GAF.git
-- 2.3项目结构介绍请前往首页查看GAF工程readme  https://github.com/SuperMap/GAF 
+ 添加GAF仓库的remote，用于拉取最新代码，执行命令git remote add supermap https://gitee.com/supermapgaf/GAF.git
+- 2.3项目结构介绍请前往首页查看GAF工程readme  https://gitee.com/supermapgaf/GAF 
 ### 3. 编译打包
 ```
 mvn clean
