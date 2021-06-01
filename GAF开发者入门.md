@@ -13,11 +13,10 @@
 - 2.1 直接拉取
 使用本地仓库，只使用远程仓库最新代码在本地运行和修改，所做修改不提交到远程开源仓库。
 ```
-https://gitee.com/supermapgaf/GAF
-
+https://gitee.com/supermapgaf/GAF，
 特别提示：GAF有两个代码仓库，
-主代码仓库地址：https://gitee.com/supermapgaf/GAF
-镜像仓库地址：https://github.com/SuperMap/GAF
+主代码仓库地址：https://gitee.com/supermapgaf/GAF，
+镜像仓库地址：https://github.com/SuperMap/GAF，
 若您要拉取代码(pull)、提交问题(new issue)和贡献代码（pull request），请到主代码仓库中操作，谢谢。
 ```
 - 2.2 Fork拉取
@@ -146,7 +145,7 @@ git push <仓库名> <主分支名>
 |   ├── gaf-mapapp -- 地图应用前端配置+单独启动入口
 |   └── gaf-webapp -- 通用前端+gaf平台前端+启动入口，也可在里边合入地图应用前端（地图应用不单独启动时）
 ```
-- 具体项目结构前往 https://github.com/SuperMap/GAF
+- 项目结构前往 https://gitee.com/supermapgaf/GAF
 2. 安装Node
 安装node 10.16.2，或者高版本，建议10.16.2下载地址：https://nodejs.org/zh-cn/download/releases/
 3. 查看当前镜像源
