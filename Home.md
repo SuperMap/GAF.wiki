@@ -1,6 +1,8 @@
 # SuperMap GAF技术文档
 
-（主库地址： https://gitee.com/supermapgaf/GAF）
+主库地址： https://gitee.com/supermapgaf/GAF
+
+2021年6月1日起，最新wiki: https://gitee.com/supermapgaf/GAF/wikis
 
 
 《gaf简介和快速入门》 (见readme.md)
