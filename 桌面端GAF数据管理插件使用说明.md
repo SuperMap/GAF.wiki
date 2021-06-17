@@ -2,11 +2,13 @@
 桌面端GAF数据管理插件使（SuperMap iDesktopX GAF插件)，使用该插件可直接在SuperMap iDesktopX中登录访问、注册、同步、下载、上传GAF数据源和工作空间
 
 ## 1.下载jar包
-地址：[GAF.jar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/GAF.jar)
+[releases](https://github.com/yifu-du/gaf-images/tree/main/gaf-idesktopx-plugin/releases/README.md)
 ## 2.安装
 - 安装SuperMap iDesktopX 10i(2020)，版本要求10.1.2以上 [官网](http://support.supermap.com.cn/product/iDesktopX.aspx)
 - 复制插件jar包到iDesktopX安装目录下的``bundles/plugin_bundles``子目录中（不存在则手动创建）
 ## 操作说明
+### 配置
+开始菜单选择GAF,在基本设置中配置GAF服务器的地址
 ### 登录
 单击左上方GAF选项弹出下拉框选择"登录"，在弹出的对话框中填写用户名密码等信息。登录完成后右侧浮动面板会多出"GAF数据源"和"GAF工作空间"
 ### 打开GAF工作空间
@@ -36,6 +38,7 @@
 ### 其他：
 上传、下载、分享、属性。。。（可自行探索）
 ## 预览
+![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/config.png)
 ![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/login.png)
 ![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/workspace.png)
 ![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/leftTop.png)
