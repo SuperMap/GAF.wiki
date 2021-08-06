@@ -58,7 +58,7 @@ mvn spring-boot:run -Dspring-boot.run.profiles=xxx
 ```
 #### 4.3 IDEA运行
 * 进入每个组件，找到Application启动类,修改启动配置
-![start](https://gitee.com/xr2333/gaf-images/blob/main/developerGuide/proxy.png)
+![start](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/activeProfiles.png)
 #### 4.4 可能遇到的问题
 * liquibase报错
 ![liquibaseError](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/liquibaseError.png)
