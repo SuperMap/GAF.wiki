@@ -47,7 +47,7 @@ mvn clean package -Dmaven.test.skip=true
 
 如图:
 
-![image-20210421105500542](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421105500542.png)
+![image-20210421105500542](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421105500542.png)
 
 ### 4.2 前端渲染
 
@@ -57,13 +57,13 @@ mvn clean package -Dmaven.test.skip=true
 yarn generate
 ```
 
-![image-20210421112049147](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421112049147.png)
+![image-20210421112049147](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421112049147.png)
 
 执行后，会对工程进行服务端渲染，构建为dist目录。
 
 然后，切换到gaf\gaf-web\gaf-mapapp目录下，同上一步操作，`yarn generate`
 
-![image-20210423163723874](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210423163723874.png)
+![image-20210423163723874](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210423163723874.png)
 
 执行后会在当前目录下生成dist目录
 
@@ -73,15 +73,15 @@ yarn generate
 
 将gaf\gaf-boot\target下的gaf-boot-2.1.0-SNAPSHOT.jar上传到/opt/gaf-boot下
 
-![image-20210421113631717](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421113631717.png)
+![image-20210421113631717](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421113631717.png)
 
 将gaf\gaf-web\gaf-webapp\dist下的所有上传到/usr/share/nginx/html/gaf-webapp/下
 
-![image-20210423180306237](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210423180306237.png)
+![image-20210423180306237](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210423180306237.png)
 
 将gaf\gaf-web\gaf-mapapp\dist下的所有上传到/usr/share/nginx/html/gaf-mapapp/下
 
-![image-20210423180412141](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210423180412141.png)
+![image-20210423180412141](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210423180412141.png)
 
 然后，使用ssh终端连接linux, 找到切换到nginx的安装目录下(本例是在/software/nginx/nginx-1.17.10/),例如：
 
@@ -89,14 +89,14 @@ yarn generate
 cd /software/nginx/nginx-1.17.10/
 ```
 
-![image-20210421141900455](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421141900455.png)
+![image-20210421141900455](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421141900455.png)
 
 ```shell
 cd conf/
 vi nginx.conf
 ```
 
-![image-20210421142028743](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421142028743.png)
+![image-20210421142028743](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421142028743.png)
 
 修改nginx的默认配置文件为，如下内容：
 
@@ -188,7 +188,7 @@ http {
 
 `vi nginx.conf`后，输入"a"进入追加模式，删除所有内容，复制上面内容，用ssh终端粘贴。接着保存内容，esc->输入:wq->enter。如图
 
-![image-20210421144341329](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421144341329.png)
+![image-20210421144341329](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421144341329.png)
 
 也可以提前编辑好同名文件，直接用ftp终端上传文件覆盖。
 
@@ -214,7 +214,7 @@ cd /opt/gaf-boot
 java -jar gaf-boot-2.1.0-SNAPSHOT.jar 
 ```
 
-![image-20210421145413360](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421145413360.png)
+![image-20210421145413360](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421145413360.png)
 
 若后端需要部署多实例，则指定端口启动`java -jar -Dserver.port=端口 gaf-boot-2.1.0-SNAPSHOT.jar `，同时在nginx的配置文件中，配置对应的ip地址和端口。
 
@@ -222,6 +222,6 @@ java -jar gaf-boot-2.1.0-SNAPSHOT.jar
 
 访问nginx所在的域名或ip地址。
 
-![image-20210421151629708](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-boot-deploy.assets/image-20210421151629708.png)
+![image-20210421151629708](https://gaf.net.cn/download/gaf/img/gaf-boot-deploy.assets/image-20210421151629708.png)
 
 则gaf-boot部署完成。

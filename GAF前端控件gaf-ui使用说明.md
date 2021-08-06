@@ -88,9 +88,9 @@ dependencies": {
 
 gaf-map-ui\src\components：主要存放地图控件、地图应用的功能组件，eg：地图控件中的叠加分析（src\components\GafMapAppQuery）、地图控件中的基础分析（src\components\GafMapAnalysics），基础分析中包含多种分析方法，如图：
 
-https://raw.githubusercontent.com/sweetpotatoHYT/gaf-images/main/gaf-map-ui/2.3.2_1.png
+https://gaf.net.cn/download/gaf/img/gaf-map-ui/2.3.2_1.png
 
-https://raw.githubusercontent.com/sweetpotatoHYT/gaf-images/main/gaf-map-ui/2.3.2_2.png
+https://gaf.net.cn/download/gaf/img/gaf-map-ui/2.3.2_2.png
 
 地图控件使用gaf-map-ui中任意组件时，直接使用即可，但如果自己组合新的控件，需要先执行以下操作：
 

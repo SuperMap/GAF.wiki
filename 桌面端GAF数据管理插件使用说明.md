@@ -2,7 +2,7 @@
 桌面端GAF数据管理插件使（SuperMap iDesktopX GAF插件)，使用该插件可直接在SuperMap iDesktopX中登录访问、注册、同步、下载、上传GAF数据源和工作空间
 
 ## 1.下载jar包
-[releases](https://github.com/yifu-du/gaf-images/tree/main/gaf-idesktopx-plugin/releases/README.md)
+[releases](https://gaf.net.cn/download/gaf/img/gaf-idesktopx-plugin/releases/README.md)
 ## 2.安装
 - 安装SuperMap iDesktopX 10i(2020)，版本要求10.1.2以上 [官网](http://support.supermap.com.cn/product/iDesktopX.aspx)
 - 复制插件jar包到iDesktopX安装目录下的``bundles/plugin_bundles``子目录中（不存在则手动创建）
@@ -38,9 +38,9 @@
 ### 其他：
 上传、下载、分享、属性。。。（可自行探索）
 ## 预览
-![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/config.png)
-![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/login.png)
-![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/workspace.png)
-![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/leftTop.png)
-![avatar](https://raw.githubusercontent.com/yifu-du/gaf-images/main/gaf-idesktopx-plugin/addDatasource.png)
+![avatar](https://gaf.net.cn/download/gaf/img/gaf-idesktopx-plugin/config.png)
+![avatar](https://gaf.net.cn/download/gaf/img/gaf-idesktopx-plugin/login.png)
+![avatar](https://gaf.net.cn/download/gaf/img/gaf-idesktopx-plugin/workspace.png)
+![avatar](https://gaf.net.cn/download/gaf/img/gaf-idesktopx-plugin/leftTop.png)
+![avatar](https://gaf.net.cn/download/gaf/img/gaf-idesktopx-plugin/addDatasource.png)
 

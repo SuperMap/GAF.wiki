@@ -58,19 +58,19 @@ mvn spring-boot:run -Dspring-boot.run.profiles=xxx
 ```
 #### 4.3 IDEA运行
 * 进入每个组件，找到Application启动类,修改启动配置
-![start](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/activeProfiles.png)
+![start](https://gaf.net.cn/download/gaf/img/developerGuide/activeProfiles.png)
 #### 4.4 可能遇到的问题
 * liquibase报错
-![liquibaseError](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/liquibaseError.png)
+![liquibaseError](https://gaf.net.cn/download/gaf/img/developerGuide/liquibaseError.png)
 * 解决办法（新增环境变量）
 ```
 spring.liquibase.enabled=false
 ```
-![liquibase](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/liquibase.png)
+![liquibase](https://gaf.net.cn/download/gaf/img/developerGuide/liquibase.png)
 * shorten command line启动类名字太长问题
-![shortenCommandLineError](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/shortenCommandLineError.png)
+![shortenCommandLineError](https://gaf.net.cn/download/gaf/img/developerGuide/shortenCommandLineError.png)
 * 解决办法（修改启动配置中shorten command line）
-![shortenCommandLine](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/shortenCommandLine.png)
+![shortenCommandLine](https://gaf.net.cn/download/gaf/img/developerGuide/shortenCommandLine.png)
 
 ### 5. 制作docker image镜像
 * 将服务下target中Jar文件和k8s中DockerFile 放到文件夹中,执行docker build命令
@@ -173,7 +173,7 @@ yarn install
 - nuxt.js 中文官网地址 https://www.nuxtjs.cn/
 8. 代理配置
 - 进入gaf-webapp/project.config.json修改
-![proxy](https://raw.githubusercontent.com/yangwei258/gaf-images/main/developerGuide/proxy.png)
+![proxy](https://gaf.net.cn/download/gaf/img/developerGuide/proxy.png)
 9. 引入组件
 - 在代码工程根目录的gaf-web/common-gaf、gaf-web/common-webapp、gaf-web/common-mapapp目录下执行命令
 
